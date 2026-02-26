@@ -126,7 +126,6 @@ body {
   background-size: cover;
   background-repeat: no-repeat;
   transform: rotateY(180deg);
-  /* background-image:url("CardContents/dragon_4.jpg"); */
  ;
 }
 
@@ -136,20 +135,3 @@ body {
 }
 
 
-
-/* .cardContainer {
-  perspective: 1000px;
-  opacity: 0;              
-  z-index: 1;
-}
-
-.cardContainer.at-center {
-  opacity: 1;
-  transition: none;
-}
-
-
-.cardContainer.dealt {
-  opacity: 1;
-  transform: translate(0, 0) scale(1) !important;
-} */
